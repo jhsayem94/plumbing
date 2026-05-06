@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faArrowLeft, faCalendarDays, faUser } from "@fortawesome/free-solid-svg-icons";
-import { blogs, getBlogBySlug } from "@/lib/content";
+import { faArrowLeft, faCalendarDays, faTag, faUser } from "@fortawesome/free-solid-svg-icons";
+import { blogs, getBlogBySlug } from "@/lib/blog-content";
 import { Container } from "@/components/layout/container";
 import { Button } from "@/components/ui/button";
 import { BlogFavoriteToggle } from "@/components/shared/blog-favorite-toggle";
@@ -58,6 +58,16 @@ export default async function BlogDetailPage({ params }) {
               </span>
               <BlogFavoriteToggle slug={blog.slug} />
             </div>
+            <div className="flex flex-wrap gap-3">
+              <span className="rounded-full border border-primary/15 bg-primary/10 px-4 py-2 text-sm font-semibold text-primary">
+                {blog.primaryKeyword}
+              </span>
+              {blog.secondaryKeywords.slice(0, 2).map((keyword) => (
+                <span key={keyword} className="rounded-full border border-stroke px-4 py-2 text-sm text-slate-600">
+                  {keyword}
+                </span>
+              ))}
+            </div>
           </div>
 
           <article className="space-y-8 text-lg leading-9 text-ink">
@@ -73,14 +83,40 @@ export default async function BlogDetailPage({ params }) {
             ))}
           </article>
 
+          {blog.faqs.length ? (
+            <section className="space-y-6">
+              <h2 className="text-3xl font-semibold text-ink">FAQs</h2>
+              <div className="space-y-4">
+                {blog.faqs.map((faq) => (
+                  <div key={faq.question} className="rounded-[22px] border border-stroke bg-white p-6 shadow-soft">
+                    <div className="text-xl font-semibold text-ink">{faq.question}</div>
+                    <p className="mt-3 text-lg leading-8 text-slate-600">{faq.answer}</p>
+                  </div>
+                ))}
+              </div>
+            </section>
+          ) : null}
+
           <div className="rounded-[28px] border border-stroke bg-secondary p-10 text-center shadow-soft">
             <h3 className="text-4xl font-semibold text-ink">Need Help With Your Plumbing?</h3>
             <p className="mx-auto mt-4 max-w-2xl text-xl leading-9 text-slate-500">
-              Our expert team in Luton is ready to assist you.
+              {blog.callToAction || "Our expert team in Luton is ready to assist you."}
             </p>
             <Button href="/contact" className="mt-6">
               Book a Plumber
             </Button>
+          </div>
+
+          <div className="flex flex-wrap gap-3 text-sm text-slate-500">
+            <span className="inline-flex items-center gap-2 rounded-full border border-stroke px-4 py-2">
+              <FontAwesomeIcon icon={faTag} className="h-3 w-3" />
+              {blog.category}
+            </span>
+            {blog.secondaryKeywords.map((keyword) => (
+              <span key={keyword} className="rounded-full border border-stroke px-4 py-2">
+                {keyword}
+              </span>
+            ))}
           </div>
         </div>
       </Container>

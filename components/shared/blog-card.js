@@ -32,7 +32,7 @@ export function BlogCard({ blog }) {
           <BlogFavoriteToggle slug={blog.slug} />
         </div>
         <h3 className="line-clamp-2 text-3xl font-semibold leading-tight text-ink">{blog.title}</h3>
-        <p className="mt-4 line-clamp-3 text-lg leading-8 text-slate-500">{blog.excerpt}</p>
+        <p className="mt-4 line-clamp-3 text-lg leading-8 text-slate-500">{blog.metaDescription || blog.excerpt}</p>
         <Link href={`/blog/${blog.slug}`} className="mt-6 inline-flex items-center gap-3 text-lg font-semibold text-primary">
           Read More
           <FontAwesomeIcon icon={faArrowRight} className="h-4 w-4" />

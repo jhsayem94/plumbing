@@ -1,4 +1,4 @@
-import { blogs } from "@/lib/content";
+import { blogs } from "@/lib/blog-content";
 import { Container } from "@/components/layout/container";
 import { PageHero } from "@/components/sections/page-hero";
 import { BlogCard } from "@/components/shared/blog-card";
