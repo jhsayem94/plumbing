@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Full Bathroom Renovation",
+    "category": "Bathroom",
+    "location": "Stopsley",
+    "summary": "Complete gut and refurbishment of a dated bathroom suite with a freestanding bath and illuminated vanity.",
+    "beforeImage": "https://images.unsplash.com/photo-1564540583246-934409427776?auto=format&fit=crop&w=900&q=80",
+    "afterImage": "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "title": "Boiler Replacement & Pipework Tidy",
+    "category": "Boiler",
+    "location": "Bury Park",
+    "summary": "Replaced an inefficient boiler with a modern A-rated combi and rerouted exposed pipework for a cleaner finish.",
+    "beforeImage": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=900&q=80",
+    "afterImage": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "title": "Blocked Drain Clearance & Repair",
+    "category": "Drainage",
+    "location": "Leagrave",
+    "summary": "CCTV survey revealed root ingress causing a severe blockage. High-pressure jetting and local repair restored full flow.",
+    "beforeImage": "https://images.unsplash.com/photo-1518081461904-9b0c6cf4b7b7?auto=format&fit=crop&w=900&q=80",
+    "afterImage": "https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "title": "Kitchen Sink & Tap Upgrade",
+    "category": "Kitchen",
+    "location": "Dunstable Road",
+    "summary": "Replaced a corroded single drainer sink with a modern undermount unit and new brushed brass tapware.",
+    "beforeImage": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
+    "afterImage": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "title": "Radiator Replacement",
+    "category": "Heating",
+    "location": "Farley Hill",
+    "summary": "Removed rusted cast iron radiators and fitted new double-panel convectors with thermostatic controls.",
+    "beforeImage": "https://images.unsplash.com/photo-1549187774-b4e9b0445b41?auto=format&fit=crop&w=900&q=80",
+    "afterImage": "https://images.unsplash.com/photo-1631048500390-90b3f3c2f6da?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "title": "Emergency Leak Damage Recovery",
+    "category": "Emergency",
+    "location": "Town Centre",
+    "summary": "Stopped an active leak, replaced the failed joint and left the utility area safe and dry the same day.",
+    "beforeImage": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=80",
+    "afterImage": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
+  }
+]

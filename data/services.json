@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "emergency-plumbing",
+    "title": "Emergency Plumbing",
+    "summary": "24/7 emergency call-out service for burst pipes, leaks and flooding across Luton.",
+    "description": "Burst pipes, severe leaks and flooding emergencies require a rapid response team. We are available day and night across Luton to minimise damage and restore your plumbing safely.",
+    "icon": "wrench",
+    "accent": "bg-rose-50 text-rose-500",
+    "checks": [
+      "24/7 availability",
+      "Within 1 hour response",
+      "Burst pipe repair",
+      "Flood damage mitigation"
+    ],
+    "image": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "slug": "boiler-repair-installation",
+    "title": "Boiler Repair & Install",
+    "summary": "Gas Safe registered engineers for boiler servicing, repairs and new installations.",
+    "description": "From annual servicing to complete boiler replacements, we keep homes warm and safe with certified boiler and heating support.",
+    "icon": "flame",
+    "accent": "bg-orange-50 text-orange-500",
+    "checks": [
+      "Gas Safe registered",
+      "All boiler brands",
+      "Annual servicing",
+      "New boiler fitting"
+    ],
+    "image": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "slug": "bathroom-installation",
+    "title": "Bathroom Installation",
+    "summary": "Full bathroom design and installation, from en-suites to luxury wet rooms.",
+    "description": "We handle the full journey from design to completion, including fixtures, pipework, tiling coordination and wet room conversions.",
+    "icon": "bath",
+    "accent": "bg-blue-50 text-blue-500",
+    "checks": [
+      "Full design service",
+      "Tiling & fixtures",
+      "Wet room conversions",
+      "Disability adaptations"
+    ],
+    "image": "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "slug": "leak-detection",
+    "title": "Leak Detection",
+    "summary": "Advanced leak detection technology to find hidden leaks without damage.",
+    "description": "Using moisture readings, thermal checks and targeted diagnostics, we trace hidden leaks quickly and repair them with minimal disruption.",
+    "icon": "search",
+    "accent": "bg-emerald-50 text-emerald-500",
+    "checks": [
+      "Non-invasive detection",
+      "Thermal imaging",
+      "Minimal disruption",
+      "Same-day repair"
+    ],
+    "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "slug": "drain-unblocking",
+    "title": "Drain Unblocking",
+    "summary": "Professional drain clearing and CCTV surveys for residential and commercial properties.",
+    "description": "Blocked drains are cleared using professional tools, jetting and inspection equipment so the problem is fixed properly and kept from coming back.",
+    "icon": "droplet",
+    "accent": "bg-violet-50 text-violet-500",
+    "checks": [
+      "High-pressure jetting",
+      "CCTV drain surveys",
+      "Root removal",
+      "Preventive maintenance"
+    ],
+    "image": "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "slug": "central-heating",
+    "title": "Central Heating",
+    "summary": "Radiator installation, power flushing and full central heating system services.",
+    "description": "From radiator replacements to power flushing and underfloor heating support, we deliver practical heating upgrades across Bedfordshire.",
+    "icon": "thermometer",
+    "accent": "bg-amber-50 text-amber-500",
+    "checks": [
+      "Radiator installation",
+      "Power flushing",
+      "System upgrades",
+      "Underfloor heating"
+    ],
+    "image": "https://images.unsplash.com/photo-1631889993959-41b4e9c6e3c5?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "slug": "shower-installation-repair",
+    "title": "Shower Installation & Repair",
+    "summary": "Electric showers, mixer showers and thermostatic valve upgrades handled in one place.",
+    "description": "We install new shower systems, repair pressure and temperature issues, and upgrade enclosures and pumps for better daily use.",
+    "icon": "shower",
+    "accent": "bg-cyan-50 text-cyan-500",
+    "checks": [
+      "All shower types",
+      "Thermostatic valves",
+      "Enclosure fitting",
+      "Pump installation"
+    ],
+    "image": "https://images.unsplash.com/photo-1629079447777-1e605162dc8d?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "slug": "kitchen-plumbing",
+    "title": "Kitchen Plumbing",
+    "summary": "Sink installation, dishwasher plumbing and tap replacements for modern kitchens.",
+    "description": "Whether you are replacing a tap, rerouting waste, or fitting new appliances, we make kitchen plumbing clean, neat and dependable.",
+    "icon": "sink",
+    "accent": "bg-teal-50 text-teal-500",
+    "checks": [
+      "Sink installation",
+      "Appliance plumbing",
+      "Tap replacement",
+      "Waste disposal"
+    ],
+    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=1200&q=80"
+  }
+]

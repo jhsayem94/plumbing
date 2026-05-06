@@ -1,0 +1,36 @@
+{
+  "name": "LutonPlumb",
+  "tagline": "Professional Plumbing",
+  "phoneDisplay": "01234 567 890",
+  "phoneHref": "+441234567890",
+  "email": "info@lutonplumb.co.uk",
+  "location": "Luton, Bedfordshire, United Kingdom",
+  "serviceAreas": [
+    {
+      "postcode": "LU1",
+      "label": "Luton Town Centre"
+    },
+    {
+      "postcode": "LU2",
+      "label": "Luton North / Leagrave"
+    },
+    {
+      "postcode": "LU3",
+      "label": "Luton West / Limbury"
+    },
+    {
+      "postcode": "LU4",
+      "label": "Luton South / Stopsley"
+    }
+  ],
+  "hours": [
+    "Mon-Fri: 8am - 6pm",
+    "Saturday: 9am - 2pm",
+    "Emergency: 24/7"
+  ],
+  "highlights": [
+    "Gas Safe Registered",
+    "Fully Insured",
+    "Free Quotes"
+  ]
+}

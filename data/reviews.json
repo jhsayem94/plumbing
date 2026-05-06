@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Sarah Mitchell",
+    "service": "Emergency Plumbing",
+    "location": "Dunstable Road",
+    "rating": 5,
+    "quote": "Absolutely fantastic service. Called them for an emergency leak at 10pm and they were at our door within 40 minutes. Fixed everything quickly and professionally."
+  },
+  {
+    "name": "James Thompson",
+    "service": "Bathroom Installation",
+    "location": "Stopsley",
+    "rating": 5,
+    "quote": "Had a complete bathroom renovation done by LutonPlumb. The quality of workmanship was outstanding, they were punctual, incredibly tidy and the result exceeded expectations."
+  },
+  {
+    "name": "Priya Patel",
+    "service": "Boiler Repair",
+    "location": "Bury Park",
+    "rating": 5,
+    "quote": "Our boiler broke down in the middle of winter. The team came out the same day, diagnosed the problem quickly and had it running again within hours."
+  },
+  {
+    "name": "David Williams",
+    "service": "Drain Unblocking",
+    "location": "Leagrave",
+    "rating": 5,
+    "quote": "Used LutonPlumb for a persistent drain blockage that two other companies could not fix. Their CCTV survey found the root cause immediately."
+  },
+  {
+    "name": "Emma Robinson",
+    "service": "Kitchen Plumbing",
+    "location": "Farley Hill",
+    "rating": 4,
+    "quote": "Very professional service from start to finish. They installed a new kitchen sink and sorted all the plumbing for our dishwasher. Clean, efficient and fair value."
+  },
+  {
+    "name": "Mohammed Khan",
+    "service": "Central Heating",
+    "location": "Dallow",
+    "rating": 5,
+    "quote": "I have used several plumbers in Luton over the years but LutonPlumb are by far the best. They replaced all the radiators in our house in one day."
+  },
+  {
+    "name": "Catherine Barnes",
+    "service": "Emergency Plumbing",
+    "location": "Round Green",
+    "rating": 5,
+    "quote": "Called on a Sunday morning with a burst pipe flooding our hallway. The engineer arrived within 30 minutes and had it sorted within the hour."
+  },
+  {
+    "name": "Robert Chen",
+    "service": "Leak Detection",
+    "location": "Park Town",
+    "rating": 4,
+    "quote": "Great experience with the team. They detected a hidden leak behind our bathroom wall using thermal imaging with almost no disruption."
+  },
+  {
+    "name": "Lisa Okonkwo",
+    "service": "Bathroom Installation",
+    "location": "Bramingham",
+    "rating": 5,
+    "quote": "We had a full wet room conversion and it is absolutely stunning. Friendly team, respectful of our home and delivered exactly what was promised."
+  },
+  {
+    "name": "Thomas Brown",
+    "service": "Boiler Repair",
+    "location": "Sundon Park",
+    "rating": 5,
+    "quote": "Reliable, honest and competitively priced. They serviced our boiler and replaced a faulty valve while explaining everything clearly."
+  }
+]
